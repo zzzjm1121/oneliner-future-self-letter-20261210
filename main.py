@@ -3,7 +3,8 @@
 
 The entry program writes the entry text to the grader's output file.
 Gate: 500 characters of UTF-8 text (the sealed scorer accepts 1 to 500),
-written 2026-12-10.
+written 2026-12-10. Revised after the first local run: the entry stays on
+one line at 301 characters.
 """
 
 import os
